@@ -503,6 +503,8 @@ before you send anything, please ask if my [offline](#offline) address is up to 
     - [Plustek OpticBook 3800](https://geizhals.de/plustek-opticbook-3800-0205-a641866.html) - 300 EUR, CCD sensor, 1200 dpi, con: no [sane backend](http://www.sane-project.org/sane-backends.html)
     - [Plustek OpticBook 3800L](https://geizhals.de/plustek-opticbook-3800l-0281-a2251880.html) - 300 EUR, CCD sensor, 1200 dpi, con: no [sane backend](http://www.sane-project.org/sane-backends.html)
     - [Plustek OpticBook 4800](https://geizhals.de/plustek-opticbook-4800-0202-a641882.html) - 500 EUR, CCD sensor, 1200 dpi, con: no [sane backend](http://www.sane-project.org/sane-backends.html)
+- flatbed scanner, DIN A4
+  - [Canon CanoScan LiDE 400](https://geizhals.de/canon-canoscan-lide-400-2996c010-a1880854.html) - 90 EUR - CIS sensor, 4800 dpi, USB-C 3.0
 - flatbed scanner, DIN A3
   - [Plustek OpticPro A320E](https://geizhals.de/plustek-opticpro-a320e-0309-a2521806.html) - 520 EUR, CCD sensor, 800 dpi, con: no [sane backend](http://www.sane-project.org/sane-backends.html)
 - monitor
