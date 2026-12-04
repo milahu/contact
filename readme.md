@@ -506,7 +506,7 @@ before you send anything, please ask if my [offline](#offline) address is up to 
 - flatbed scanner, DIN A3
   - [Plustek OpticPro A320E](https://geizhals.de/plustek-opticpro-a320e-0309-a2521806.html) - 520 EUR, CCD sensor, 800 dpi, con: no [sane backend](http://www.sane-project.org/sane-backends.html)
 - monitor
-  - [iiyama ProLite XB2491H-B1, 23.8"](https://geizhals.de/iiyama-prolite-xb2491h-b1-a3753706.html) - 100 EUR, IPS, 1920x1080 (Full HD), 12 Watt, 350cd/​m²
+  - [Samsung Odyssey G4 G40H, 27"](https://geizhals.de/samsung-odyssey-g4-g40h-ls27hg402euxen-a3809110.html) - 150 EUR, Netzteil: extern, Reaktionszeit: 1ms (GtG), IPS, 1920x1080 (Full HD), 21 Watt, Helligkeit SDR: 300cd/​m²
 - winter jacket: Condor Summit Softshell - black - XL
   - https://condoroutdoor.com/products/condor-summit-tactical-softshell-jacket?variant=44504186978455 - 130 usd
 - scarf: beechfield morf original - https://beechfield.com/products/b900-morfr-original - black
