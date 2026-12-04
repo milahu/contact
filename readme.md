@@ -653,6 +653,11 @@ before you send anything, please ask if my [offline](#offline) address is up to 
     - [ebay: cclo-526](https://www.ebay.de/itm/318873536921?var=617091081649) - 14 EUR
 - clothes
   - [SWEATSHIRT *FRUIT OF THE LOOM* KAPUZEN PULLOVER Hoodie - XL - Black](https://www.ebay.de/itm/351836909645?var=621048896027) - 20 eur
+  - longshirt
+    - Build Your Brand - Shaped Long Tee (BY028)
+      - [Build Your Brand Shaped Long Tee T-Shirt Herren Longshirt Basic, Größe XS](https://www.ebay.de/itm/178339993258?var=477711336973) - 7 EUR
+      - [Build Your Brand Shaped Long Tee T-Shirt Herren Longshirt Basic, Größe S](https://www.ebay.de/itm/178339993258?var=477711336978) - 7 EUR
+      - [Build Your Brand Shaped Long Tee T-Shirt Herren Longshirt Basic, Größe M](https://www.ebay.de/itm/178339993258?var=477711336983) - 7 EUR
   - [South Park Towelie Strandtuch, offizielles Lizenzprodukt, 76,2 x 152,4 cm](https://www.amazon.de/South-Towelie-Strandtuch-offizielles-Lizenzprodukt/dp/B091X29RHQ) - 112 EUR
 - knives
   - [Haller Combat Dagger schwarzer Dolch Stiefelmesser](https://www.markenmesser24.com/haller-combat-dagger-schwarzer-dolch-stiefelmesser-16645.html) - 30 eur
