@@ -334,12 +334,13 @@ before you send anything, please ask if my [offline](#offline) address is up to 
   - https://geizhals.de/?cat=umtsover&xf=148_Android~157_131072~18414_3.5mm+Klinke~18414_USB-C~19410_8~2607_8192~3287_wechselbar&sort=eintr&hloc=at&hloc=de&v=e&pg=1
   - battery: removable
     - TODO verify datasheet, dont trust geizhals.de
-  - waterproof
+  - waterproof: IP68
   - RAM: 8GB more
   - internal storage: 128GB or more
   - OS: android (or linux) (ideally a device with open-source drivers, firmware, hardware... aka "military grade security")
   - color: black or grey
   - ports: USB-C, 3.5mm audio jack
+  - [Gigaset GX6 Pro Titanium Black](https://geizhals.de/gigaset-gx6-pro-titanium-black-s30853-h1529-r112-a2966240.html) - 300 EUR
 - tablet, IP68-waterproof
   - https://geizhals.de/?cmp=3461841&cmp=3461817&cmp=3461843&cmp=3461831&cmp=3305275&cmp=3305279&cmp=3461842&cmp=3461850&active=1
 - ebook reader
